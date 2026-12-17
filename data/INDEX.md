@@ -6,6 +6,7 @@
 - data/1m/NQ_2026-12-14_1m.csv
 - data/1m/NQ_2026-12-15_1m.csv
 - data/1m/NQ_2026-12-16_1m.csv
+- data/1m/NQ_2026-12-17_1m.csv
 - data/5m/NQ_2026-10-07_5m.csv
 - data/5m/NQ_2026-10-08_5m.csv
 - data/5m/NQ_2026-10-09_5m.csv
@@ -57,3 +58,4 @@
 - data/5m/NQ_2026-12-14_5m.csv
 - data/5m/NQ_2026-12-15_5m.csv
 - data/5m/NQ_2026-12-16_5m.csv
+- data/5m/NQ_2026-12-17_5m.csv
