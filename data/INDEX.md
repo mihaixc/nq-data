@@ -1,13 +1,12 @@
 # NQ session files
 
-- data/1m/NQ_2026-12-14_1m.csv
 - data/1m/NQ_2026-12-15_1m.csv
 - data/1m/NQ_2026-12-16_1m.csv
 - data/1m/NQ_2026-12-17_1m.csv
 - data/1m/NQ_2026-12-18_1m.csv
 - data/1m/NQ_2026-12-21_1m.csv
 - data/1m/NQ_2026-12-22_1m.csv
-- data/5m/NQ_2026-10-12_5m.csv
+- data/1m/NQ_2026-12-23_1m.csv
 - data/5m/NQ_2026-10-13_5m.csv
 - data/5m/NQ_2026-10-14_5m.csv
 - data/5m/NQ_2026-10-15_5m.csv
@@ -59,3 +58,4 @@
 - data/5m/NQ_2026-12-18_5m.csv
 - data/5m/NQ_2026-12-21_5m.csv
 - data/5m/NQ_2026-12-22_5m.csv
+- data/5m/NQ_2026-12-23_5m.csv
